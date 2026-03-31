@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "title": "Muhammad Ganesar Zena",
+    "desc": "Informatika UMN",
+    "email": "zena@email.com",
+    "image": "zena"
+  },
+  {
+    "id": "2",
+    "title": "Rasya",
+    "desc": "Informatika UMN",
+    "email": "rasya@email.com",
+    "image": "rasya"
+  },
+  {
+    "id": "3",
+    "title": "Bagas",
+    "desc": "Informatika UMN",
+    "email": "bagas@email.com",
+    "image": "bagas"
+  }
+]
